@@ -1,0 +1,25 @@
+# Reproducible environment for OutCyte 3.0.
+#
+#   conda env create -f environment.yml
+#   conda activate outcyte3
+#   pip install .
+#
+# Python is pinned here because that is the only way to guarantee it: pip
+# installs into whatever interpreter it is called from. Creating the
+# environment first makes the version explicit rather than incidental.
+name: outcyte3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - numpy>=1.24
+      - pandas>=2.0
+      - scikit-learn>=1.8,<1.9
+      - joblib>=1.3
+      - torch>=2.0
+      - transformers>=4.40,<4.48.2
+      - esm>=3.0
+      - h5py>=3.8
+      - tqdm>=4.65

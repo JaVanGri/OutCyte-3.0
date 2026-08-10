@@ -1,0 +1,11 @@
+# Versions used for development and testing.
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.8,<1.9
+joblib>=1.3
+torch>=2.0
+transformers>=4.40,<4.48.2
+esm>=3.0
+httpx>=0.23
+h5py>=3.8
+tqdm>=4.65
